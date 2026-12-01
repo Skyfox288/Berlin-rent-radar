@@ -372,6 +372,7 @@ https://stadtundland.de/wohnungssuche/1050%2F5230%2F00451
 https://stadtundland.de/wohnungssuche/1050%2F5232%2F00106
 https://stadtundland.de/wohnungssuche/1050%2F5232%2F00150
 https://stadtundland.de/wohnungssuche/1050%2F5232%2F00209
+https://stadtundland.de/wohnungssuche/1050%2F8103%2F00021
 https://stadtundland.de/wohnungssuche/1050%2F8104%2F00075
 https://stadtundland.de/wohnungssuche/1050%2F8105%2F00007
 https://stadtundland.de/wohnungssuche/1050%2F8106%2F00062
@@ -1372,6 +1373,7 @@ https://www.degewo.de/de/properties/W1400-40636-1300-1801.html
 https://www.degewo.de/de/properties/W1400-40637-0310-0602.html
 https://www.degewo.de/de/properties/W1400-40660-0010-0104.html
 https://www.degewo.de/de/properties/W1400-40663-0620-0907.html
+https://www.degewo.de/de/properties/W1400-40663-1450-2002.html
 https://www.degewo.de/de/properties/W1400-40704-0190-0603.html
 https://www.degewo.de/de/properties/W1400-40723-0230-0601.html
 https://www.degewo.de/de/properties/W1400-40723-0250-0103.html
@@ -1811,6 +1813,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-0305-01
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-0903-0328
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-1405-0558
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-1601-0608
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01602-2103-0765
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01603-0301-0155
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01607-0101-0018
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01607-0602-0221
