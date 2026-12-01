@@ -1769,6 +1769,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01114-0101-00
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01114-0802-0308
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01114-0902-0324
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01116-0201-0049
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01117-0101-0013
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01118-1501-0203
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01119-0204-0065
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01121-0101-0002
@@ -1894,6 +1895,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01920-0120-04
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01920-0126-0556
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01921-0101-0036
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01921-0101-0039
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01922-0101-0039
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01922-0104-0157
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01922-0106-0210
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01923-0101-0006
@@ -2619,6 +2621,7 @@ https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20778-50.html?
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20803-248.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20803-370.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20813-3.html?t=ibw
+https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-118.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-14.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-17.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-207.html?t=ibw
@@ -2626,6 +2629,7 @@ https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-210.html
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-318.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-319.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-327.html?t=ibw
+https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-361.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-5.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20815-59.html?t=ibw
 https://www.howoge.de/wohnungen-gewerbe/wohnungssuche/detail/1770-20830-24.html?t=ibw
