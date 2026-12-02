@@ -1684,6 +1684,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-0902-02
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1101-0270
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1203-0321
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1203-0322
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1402-0386
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0411
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0423
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0443
@@ -1703,6 +1704,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01035-0201-00
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01035-0201-0056
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01035-0201-0059
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01035-0201-0062
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01035-0201-0070
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-0103-0051
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-0202-0166
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-0301-0180
@@ -1870,6 +1872,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01631-0601-00
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01631-1601-0148
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01632-0101-0008
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01704-0101-0006
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01704-0403-0077
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01707-0101-0008
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01711-0301-0129
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01713-0202-0047
