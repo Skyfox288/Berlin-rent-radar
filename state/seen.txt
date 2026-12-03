@@ -772,6 +772,7 @@ https://www.degewo.de/de/properties/W1100-42201-0401-0101.html
 https://www.degewo.de/de/properties/W1100-42201-0488-0101.html
 https://www.degewo.de/de/properties/W1100-42201-0521-0605.html
 https://www.degewo.de/de/properties/W1100-42201-0536-0303.html
+https://www.degewo.de/de/properties/W1100-42201-0554-0501.html
 https://www.degewo.de/de/properties/W1100-42201-0582-0702.html
 https://www.degewo.de/de/properties/W1100-52111-0018-0102.html
 https://www.degewo.de/de/properties/W1100-52111-0031-0301.html
@@ -1403,6 +1404,7 @@ https://www.degewo.de/de/properties/W1400-40589-0990-1402.html
 https://www.degewo.de/de/properties/W1400-40589-1060-1501.html
 https://www.degewo.de/de/properties/W1400-40589-1140-1601.html
 https://www.degewo.de/de/properties/W1400-40602-0160-0602.html
+https://www.degewo.de/de/properties/W1400-40636-0420-0701.html
 https://www.degewo.de/de/properties/W1400-40636-1300-1801.html
 https://www.degewo.de/de/properties/W1400-40637-0310-0602.html
 https://www.degewo.de/de/properties/W1400-40660-0010-0104.html
