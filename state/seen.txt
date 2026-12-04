@@ -402,6 +402,7 @@ https://stadtundland.de/wohnungssuche/1050%2F8114%2F00475
 https://stadtundland.de/wohnungssuche/1050%2F8116%2F00205
 https://stadtundland.de/wohnungssuche/1050%2F8117%2F00451
 https://stadtundland.de/wohnungssuche/1050%2F8119%2F00207
+https://stadtundland.de/wohnungssuche/1050%2F8121%2F00009
 https://stadtundland.de/wohnungssuche/1050%2F8125%2F00011
 https://stadtundland.de/wohnungssuche/1050%2F8125%2F00067
 https://stadtundland.de/wohnungssuche/1050%2F8125%2F00079
@@ -1798,6 +1799,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1301-05
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1301-0525
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0530
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0531
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0540
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0544
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0547
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1401-0557
