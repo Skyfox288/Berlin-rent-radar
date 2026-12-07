@@ -112,6 +112,7 @@ https://stadtundland.de/wohnungssuche/1001%2F0447%2F00036
 https://stadtundland.de/wohnungssuche/1001%2F0448%2F00047
 https://stadtundland.de/wohnungssuche/1001%2F0449%2F00122
 https://stadtundland.de/wohnungssuche/1001%2F0449%2F00132
+https://stadtundland.de/wohnungssuche/1001%2F0449%2F00168
 https://stadtundland.de/wohnungssuche/1001%2F0450%2F00220
 https://stadtundland.de/wohnungssuche/1001%2F0450%2F00266
 https://stadtundland.de/wohnungssuche/1001%2F0450%2F00303
@@ -416,6 +417,7 @@ https://stadtundland.de/wohnungssuche/1050%2F8125%2F00079
 https://stadtundland.de/wohnungssuche/1050%2F8126%2F00056
 https://stadtundland.de/wohnungssuche/1050%2F8126%2F00254
 https://stadtundland.de/wohnungssuche/1050%2F8127%2F00296
+https://stadtundland.de/wohnungssuche/1050%2F8130%2F00168
 https://stadtundland.de/wohnungssuche/1050%2F8138%2F00002
 https://stadtundland.de/wohnungssuche/1050%2F8142%2F00094
 https://stadtundland.de/wohnungssuche/1050%2F8142%2F00130
