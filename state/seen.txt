@@ -42,6 +42,7 @@ https://stadtundland.de/wohnungssuche/1001%2F0031%2F00237
 https://stadtundland.de/wohnungssuche/1001%2F0032%2F00088
 https://stadtundland.de/wohnungssuche/1001%2F0032%2F00127
 https://stadtundland.de/wohnungssuche/1001%2F0033%2F00028
+https://stadtundland.de/wohnungssuche/1001%2F0033%2F00042
 https://stadtundland.de/wohnungssuche/1001%2F0033%2F00060
 https://stadtundland.de/wohnungssuche/1001%2F0110%2F00010
 https://stadtundland.de/wohnungssuche/1001%2F0111%2F00008
@@ -1036,6 +1037,7 @@ https://www.degewo.de/de/properties/W1150-01426-0078-0301.html
 https://www.degewo.de/de/properties/W1150-01426-0184-0104.html
 https://www.degewo.de/de/properties/W1150-01426-0195-0404.html
 https://www.degewo.de/de/properties/W1150-01426-0297-0202.html
+https://www.degewo.de/de/properties/W1150-21705-0005-0107.html
 https://www.degewo.de/de/properties/W1150-21705-0011-0203.html
 https://www.degewo.de/de/properties/W1150-21705-0024-0306.html
 https://www.degewo.de/de/properties/W1150-21705-0027-0309.html
