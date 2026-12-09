@@ -1624,6 +1624,7 @@ https://www.degewo.de/de/properties/W1500-31802-0014-0303.html
 https://www.degewo.de/de/properties/W1500-31802-0052-0603.html
 https://www.degewo.de/de/properties/W1500-31909-0003-0201.html
 https://www.degewo.de/de/properties/W3110-00193-0098-0202.html
+https://www.degewo.de/de/properties/W3110-00237-0116-0501.html
 https://www.degewo.de/de/properties/W3110-00506-0004-0101.html
 https://www.degewo.de/de/properties/W3110-00537-0008-0102.html
 https://www.degewo.de/de/properties/W3110-00614-0012-0403.html
