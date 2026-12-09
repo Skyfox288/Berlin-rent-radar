@@ -1518,7 +1518,9 @@ https://www.degewo.de/de/properties/W1400-40858-0190-0603.html
 https://www.degewo.de/de/properties/W1400-50014-0110-0303.html
 https://www.degewo.de/de/properties/W1400-50014-0260-0702.html
 https://www.degewo.de/de/properties/W1400-50016-0180-0302.html
+https://www.degewo.de/de/properties/W1400-50016-0340-0102.html
 https://www.degewo.de/de/properties/W1400-50017-0530-0401.html
+https://www.degewo.de/de/properties/W1400-50018-0440-0101.html
 https://www.degewo.de/de/properties/W1400-50018-0590-0402.html
 https://www.degewo.de/de/properties/W1400-50035-0080-0302.html
 https://www.degewo.de/de/properties/W1400-50035-0250-0101.html
@@ -2358,6 +2360,7 @@ https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00560-0101-00
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00604-0102-0016
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00700-0101-0009
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00801-0102-0018
+https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0130
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6025-32592-0101-0031
 https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6025-32592-0201-0062
