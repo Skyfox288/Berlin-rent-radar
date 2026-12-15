@@ -1595,6 +1595,7 @@ https://www.degewo.de/de/properties/W1400-57002-0080-0302.html
 https://www.degewo.de/de/properties/W1400-57002-0160-0103.html
 https://www.degewo.de/de/properties/W1400-57002-0900-0401.html
 https://www.degewo.de/de/properties/W1400-60036-0310-0804.html
+https://www.degewo.de/de/properties/W1400-60036-0830-0301.html
 https://www.degewo.de/de/properties/W1400-60037-0190-0701.html
 https://www.degewo.de/de/properties/W1400-60040-0310-1102.html
 https://www.degewo.de/de/properties/W1400-60040-0630-1102.html
