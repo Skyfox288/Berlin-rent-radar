@@ -1623,6 +1623,7 @@ https://www.degewo.de/de/properties/W1500-00752-0012-0501.html
 https://www.degewo.de/de/properties/W1500-00753-0082-0503.html
 https://www.degewo.de/de/properties/W1500-00756-0030-0701.html
 https://www.degewo.de/de/properties/W1500-00757-0039-0101.html
+https://www.degewo.de/de/properties/W1500-00757-0051-0203.html
 https://www.degewo.de/de/properties/W1500-00757-0052-0204.html
 https://www.degewo.de/de/properties/W1500-00757-0065-0304.html
 https://www.degewo.de/de/properties/W1500-00757-0110-0604.html
